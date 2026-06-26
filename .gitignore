@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Databricks
+.databricks/
+
+# Data files
+*.csv
+*.json
+*.parquet
+
+# Logs
+logs/
